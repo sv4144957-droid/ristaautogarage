@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Rista Auto Garage | Dark Professional Website</title>
+<meta name="description" content="Rista Auto Garage - Complete automotive services: repairs, maintenance, diagnostics, tyres & alignment, detailing, insurance, home pickup & drop, home service, second-hand cars.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet"/>
+<style>
+:root{
+  --bg: #0b0f14;
+  --card: #121821;
+  --muted: #93a4b7;
+  --text: #e6edf3;
+  --primary: #00e0ff;
+  --accent: #5b8cff;
+  --success: #16e3a1;
+  --warn: #ffb86b;
+  --danger: #ff6b6b;
+  --shadow: 0 10px 30px rgba(0,0,0,.35);
+  --radius: 12px;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{
+  font-family:'Inter',sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.6;
+}
+a{color:var(--primary);text-decoration:none;}
+img{max-width:100%;display:block;}
+header{
+  position:sticky;top:0;z-index:1000;
+  background:rgba(18,24,33,.95);
+  backdrop-filter:blur(10px);
+  box-shadow:var(--shadow);
+}
+.nav{
+  max-width:1200px;margin:auto;
+  display:flex;justify-content:space-between;align-items:center;
+  padding:15px 20px;
+}
+.logo{font-size:1.3rem;font-weight:700;color:var(--primary);}
+nav ul{list-style:none;display:flex;gap:20px;}
+nav li a{color:var(--text);font-weight:500;transition:.3s;}
+nav li a:hover{color:var(--primary);}
+.hero{
+  text-align:center;
+  padding:100px 20px;
+  background:url("https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=80") no-repeat center/cover;
+  position:relative;color:#fff;
+}
+.hero::before{
+  content:"";position:absolute;inset:0;background:rgba(0,0,0,.65);
+}
+.hero-content{
+  position:relative;z-index:1;max-width:700px;margin:auto;
+}
+.hero h1{font-size:2.8rem;color:var(--primary);}
+.hero p{margin:20px auto;color:#ddd;}
+.btn{
+  display:inline-block;margin-top:20px;padding:12px 24px;
+  background:var(--primary);color:#000;font-weight:600;
+  border-radius:var(--radius);transition:.3s;
+}
+.btn:hover{background:var(--accent);color:#fff;}
+.team{
+  max-width:1200px;margin:60px auto;padding:0 20px;text-align:center;
+}
+.team-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:25px;
+}
+.card{
+  background:var(--card);padding:25px;border-radius:var(--radius);
+  box-shadow:var(--shadow);transition:.3s;
+}
+.card:hover{transform:translateY(-8px);}
+.card h3{margin-bottom:8px;color:var(--primary);}
+.card p{color:var(--muted);}
+.map{
+  padding:40px 20px;text-align:center;
+}
+.map iframe{border:0;border-radius:var(--radius);width:100%;height:350px;}
+.form-section{
+  max-width:1200px;margin:60px auto;padding:0 20px;
+}
+.form-section h2{text-align:center;margin-bottom:20px;color:var(--primary);}
+form{
+  background:var(--card);padding:25px;border-radius:var(--radius);
+  box-shadow:var(--shadow);
+}
+label{display:block;margin-top:15px;margin-bottom:5px;font-weight:500;}
+input,select,textarea{
+  width:100%;padding:10px;border-radius:var(--radius);
+  border:1px solid #222;background:#0f141b;color:var(--text);
+}
+.services-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:15px;margin-top:15px;
+}
+.service-box{
+  background:#0f141b;padding:15px;border-radius:var(--radius);
+  border:1px solid #222;text-align:center;cursor:pointer;
+  transition:all 0.3s ease;
+}
+.service-box:hover{
+  background:var(--accent);
+  transform:scale(1.05);
+}
+.service-box input{display:none;}
+.service-box label{cursor:pointer;}
+footer{
+  text-align:center;padding:30px 20px;background:#0a0d11;
+  color:var(--muted);margin-top:40px;
+}
+footer a{color:var(--primary);}
+@media (max-width: 600px){
+  .hero h1{font-size: 2rem;}
+  .hero p{font-size: 0.9rem;}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <div class="logo">Rista Auto Garage</div>
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#team">Team</a></li>
+        <li><a href="#form">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <h1>Complete Auto Care You Can Trust</h1>
+    <p>Expert repairs, diagnostics, tyres & alignment, detailing, insurance and more. Quality service with home pickup & drop available.</p>
+    <a href="#form" class="btn">Book Service Now</a>
+  </div>
+</section>
+
+<section id="team" class="team">
+  <h2 style="color:var(--primary); margin-bottom:20px;">Our Team</h2>
+  <div class="team-grid">
+    <div class="card"><h3>Ravi Shanker Vishwakarma</h3><p>Owner & Chief Consultant<br>📞 7510015555</p></div>
+    <div class="card"><h3>Shivam Vishwakarma</h3><p>Assistant Consultant<br>📞 7408072000</p></div>
+    <div class="card"><h3>Ashraf Ali</h3><p>Head Mechanic</p></div>
+    <div class="card"><h3>Gajraj Prajapati</h3><p>Mechanic</p></div>
+  </div>
+</section>
+
+<section id="contact" class="map">
+  <h2 style="color:var(--primary); margin-bottom:20px;">Find Us Here</h2>
+  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3566.2314632570346!2d81.65799987447193!3d26.38312418334681!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399a9ababc12345%3ARista%20Auto%20Garage!2sRaibareli%20Sultanpur%20Road%2C%20NH-232%2C%20Shardan%2C%20Dharaimafi%2C%20Uttar%20Pradesh%20227412!5e0!3m2!1sen!2sin!4v1691234567890" allowfullscreen loading="lazy"></iframe>
+</section>
+
+<section id="form" class="form-section">
+  <h2>Book Your Service</h2>
+  <!-- Replace YOUR_FORM_ID with Formspree form ID -->
+  <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+    <label>Car Name</label>
+    <input type="text" name="car-name" placeholder="e.g. Swift Dzire" required>
+
+    <label>Brand</label>
+    <input type="text" name="brand" placeholder="e.g. Maruti Suzuki" required>
+
+    <label>Transmission Type</label>
+    <select name="transmission" required>
+      <option>Manual</option>
+      <option>Automatic</option>
+    </select>
+
+    <label>Fuel Type</label>
+    <select name="fuel-type" required>
+      <option>Petrol</option>
+      <option>Diesel</option>
+      <option>CNG</option>
+      <option>LPG</option>
+    </select>
+
+    <label>Owner Contact Number</label>
+    <input type="tel" name="owner-contact" placeholder="Enter contact number" required>
+
+    <label>Location</label>
+    <input type="text" name="owner-location" placeholder="Enter your location" required>
+
+    <label>Select Services</label>
+    <div class="services-grid">
+      <div class="service-box">
+        <input type="checkbox" id="s1" name="services[]" value="Routine Checkup">
+        <label for="s1">Routine Checkup</label>
+      </div>
+      <div class="service-box">
+        <input type="checkbox" id="s2" name="services[]" value="General Repair">
+        <label for="s2">General Repair</label>
+      </div>
+      <div class="service-box">
+        <input type="checkbox" id="s3" name="services[]" value="Performance & Tuning">
+        <label for="s3">Performance & Tuning</label>
+      </div>
+      <div class="service-box">
+        <input type="checkbox" id="s4" name="services[]" value="Tyre & Alignment">
+        <label for="s4">Tyre & Alignment</label>
+      </div>
+      <div class="service-box">
+        <input type="checkbox" id="s5" name="services[]" value="Denting & Painting">
+        <label for="s5">Denting & Painting</label>
+      </div>
+      <div class="service-box">
+        <input type="checkbox" id="s6" name="services[]" value="Insurance">
+        <label for="s6">Insurance</label>
+      </div>
+    </div>
+
+    <button type="submit" class="btn" style="margin-top:20px;">Submit Booking</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2025 Rista Auto Garage | Designed with ❤️</p>
+  <p><a href="#">Privacy Policy</a> | <a href="#">Terms & Conditions</a></p>
+</footer>
+
+</body>
+</html>
